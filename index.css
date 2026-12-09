@@ -105,3 +105,49 @@ button{
     flex-wrap: wrap;
     flex: 1;
 }
+/* qoutes css */
+.qoute{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #E5E7EB;
+    padding: 50px;
+    text-align: center;
+}
+.qoute p{
+    color: black;
+    max-width: 300px;
+}
+#edit{
+    align-self: flex-end;
+    font-weight: bold;
+}
+.leftAction p{
+    color: white;
+}
+.ac{
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+.action{
+    display: flex;
+    background-color:blue;
+    justify-content: space-evenly;
+    padding: 20px;
+    width: 100%;
+    border-radius: 10px;
+}
+button{
+    width: 200px;
+    justify-self: center;
+    align-self: center;
+    border: 2px solid white;
+}
+footer{
+    background-color: #1F2937;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
